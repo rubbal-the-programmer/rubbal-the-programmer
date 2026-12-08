@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @rubbal-the-programmer
+- 👋 Hi, I’m @predator
 - 👀 I’m interested in python language
 - 🌱 I’m currently learning machine learning
 - 💞️ I’m looking to collaborate on ...
